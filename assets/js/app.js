@@ -47,7 +47,7 @@
     if(gs) gs.innerHTML=area.toFixed(1)+'<small>м² кровли</small>';
     if(gd){
       gd.innerHTML=
-        '<div><span>Длина скатa</span><b>'+slope.toFixed(2)+' м</b></div>'+
+        '<div><span>Длина ската</span><b>'+slope.toFixed(2)+' м</b></div>'+
         '<div><span>Периметр для водостока</span><b>'+per.toFixed(1)+' м</b></div>'+
         '<div><span>Площадь основания</span><b>'+(W*L).toFixed(1)+' м²</b></div>';
     }
